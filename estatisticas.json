@@ -1,0 +1,15 @@
+{
+  "compostos_unicos_drugbank_id": 11168,
+  "linhas": 11168,
+  "com_nome": 8847,
+  "com_alvo": 2262,
+  "aprovados_ou_comercializados": 3697,
+  "em_drugcentral": 3494,
+  "druglike_HA15_MW200_900": 9256,
+  "pares_unichem": 11168,
+  "chembl_sem_estrutura": 0,
+  "descartados_rdkit": {
+    "smiles_invalido": 0,
+    "sem_atomo": 0
+  }
+}
