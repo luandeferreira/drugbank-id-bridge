@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset, please cite it together with the upstream
+  sources listed under "references" below. ChEMBL and DrugCentral are
+  CC BY-SA licensed and require attribution.
+title: "drugbank-id-bridge: a drug catalogue keyed by DrugBank IDs, rebuilt from open sources"
+abstract: >-
+  A catalogue of 11,168 compounds keyed by DrugBank identifiers,
+  reconstructed entirely from open, redistributable sources. The
+  DBxxxxx identifiers come from the ChEMBL to DrugBank cross-reference
+  table published by UniChem under CC0; structures, names and approval
+  status come from ChEMBL 37; INN, CAS numbers and drug-target
+  interactions come from DrugCentral. Structures are standardised with
+  RDKit. No DrugBank data is included or redistributed. Built as the
+  compound input for compound-protein interaction screening after
+  DrugBank's academic downloads became unavailable.
+type: dataset
+authors:
+  - given-names: Luan Henrique
+    family-names: de Souza Ferreira
+    alias: luandeferreira
+repository-code: "https://github.com/luandeferreira/drugbank-id-bridge"
+version: 1.0.0
+date-released: "2026-12-30"
+license:
+  - MIT
+  - CC-BY-SA-4.0
+keywords:
+  - bioinformatics
+  - cheminformatics
+  - drug discovery
+  - drug repurposing
+  - compound-protein interaction
+  - virtual screening
+  - open data
+  - reproducible research
+  - ChEMBL
+  - DrugCentral
+  - UniChem
+  - RDKit
+references:
+  - type: article
+    title: >-
+      The ChEMBL Database in 2023: a drug discovery platform spanning
+      multiple bioactivity data types and time periods
+    authors:
+      - family-names: Zdrazil
+        given-names: Barbara
+    journal: Nucleic Acids Research
+    year: 2024
+    notes: "Source of structures, names, synonyms and maximum clinical phase (ChEMBL 37, CC BY-SA 3.0)."
+  - type: article
+    title: >-
+      DrugCentral 2023 extends human clinical data and integrates
+      veterinary drugs
+    authors:
+      - family-names: Avram
+        given-names: Sorin
+    journal: Nucleic Acids Research
+    year: 2023
+    notes: "Source of INN, CAS registry numbers and drug-target interactions (CC BY-SA 4.0)."
+  - type: article
+    title: >-
+      UniChem: a unified chemical structure cross-referencing and
+      identifier tracking system
+    authors:
+      - family-names: Chambers
+        given-names: Jon
+    journal: Journal of Cheminformatics
+    year: 2013
+    notes: "Source of the ChEMBL to DrugBank identifier mapping (CC0 1.0)."

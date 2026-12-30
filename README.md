@@ -129,6 +129,10 @@ adaptation of the dataset. [`DATA_LICENSE`](DATA_LICENSE) spells out where that 
 
 ## How to cite
 
+`CITATION.cff` in the repository root carries this in machine-readable form, including the
+upstream references, so GitHub's "Cite this repository" button and most reference managers
+pick it up directly.
+
 Cite the upstream sources, not just this repository:
 
 - **ChEMBL 37** — Zdrazil B. et al. The ChEMBL Database in 2023. *Nucleic Acids Research* (2024).

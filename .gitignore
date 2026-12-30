@@ -1,0 +1,31 @@
+# Upstream downloads used to rebuild the dataset.
+# Hundreds of megabytes, fetched from ChEMBL, UniChem and DrugCentral.
+# See the "Reproducing" section of README.md.
+dl/
+*.txt.gz
+*.tsv.gz
+chembl_*_chemreps.txt
+src1src2.txt
+structures.smiles.tsv
+
+# ChEMBL API response cache written by build_banco.py.
+# Regenerable, and large enough to be noise in diffs.
+cache_chembl_api.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Environment and editors
+.env
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
