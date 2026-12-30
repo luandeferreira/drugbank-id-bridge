@@ -119,10 +119,13 @@ Keep both lists for that reason.
 
 Two licences, and the distinction matters:
 
-- **Code** (`build_banco.py`) — MIT.
-- **Data** (everything under `data/`) — CC BY-SA 4.0, inherited from ChEMBL and DrugCentral.
-  ShareAlike is viral: derivatives of the data carry the same licence, and attribution is
-  required.
+- **Code** (`build_banco.py`) — MIT, see [`LICENSE`](LICENSE).
+- **Data** (everything under `data/`) — CC BY-SA 4.0, see [`DATA_LICENSE`](DATA_LICENSE).
+  Inherited from ChEMBL and DrugCentral. ShareAlike is viral: a redistributed copy of the
+  tables carries the same licence, and attribution is required.
+
+Results computed from the data — scores, rankings, figures — are your own work, not an
+adaptation of the dataset. [`DATA_LICENSE`](DATA_LICENSE) spells out where that line falls.
 
 ## How to cite
 

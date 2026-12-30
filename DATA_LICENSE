@@ -1,0 +1,74 @@
+# Data licence
+
+This file covers everything under `data/`. The code in this repository
+(`build_banco.py`) is covered separately by `LICENSE` (MIT).
+
+## Licence
+
+The datasets under `data/` are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0).
+
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by-sa/4.0/
+
+This is not a choice made for convenience. The data is derived from ChEMBL
+(CC BY-SA 3.0) and DrugCentral (CC BY-SA 4.0), whose ShareAlike terms require
+derivative datasets to carry the same licence.
+
+## What ShareAlike means for you
+
+You may copy, redistribute, adapt and build upon this data, including
+commercially, provided that you:
+
+1. **Attribute** the upstream sources (see below).
+2. **License any derivative dataset under CC BY-SA 4.0** as well.
+3. **Indicate changes** you made.
+4. **Apply no further restrictions** — no DRM or additional legal terms that
+   stop others from doing what this licence permits.
+
+Results computed *from* this data — model scores, rankings, figures in a paper
+— are generally your own work rather than an adaptation of the dataset. A
+redistributed copy of the tables, modified or not, is an adaptation and carries
+CC BY-SA 4.0.
+
+## Required attribution
+
+Cite the upstream sources, not only this repository:
+
+- **ChEMBL 37** (EMBL-EBI), CC BY-SA 3.0 — structures, names, synonyms, maximum
+  clinical phase, withdrawn flags.
+  Zdrazil B. et al. The ChEMBL Database in 2023: a drug discovery platform
+  spanning multiple bioactivity data types and time periods.
+  *Nucleic Acids Research* (2024). https://www.ebi.ac.uk/chembl/
+
+- **DrugCentral** (University of New Mexico), CC BY-SA 4.0 — INN, CAS registry
+  numbers, drug-target interactions, mechanism of action.
+  Avram S. et al. DrugCentral 2023 extends human clinical data and integrates
+  veterinary drugs. *Nucleic Acids Research* (2023).
+  https://drugcentral.org/
+
+- **UniChem** (EMBL-EBI), CC0 1.0 — the ChEMBL to DrugBank identifier mapping.
+  Chambers J. et al. UniChem: a unified chemical structure cross-referencing
+  and identifier tracking system. *Journal of Cheminformatics* (2013).
+  https://www.ebi.ac.uk/unichem/
+  CC0 waives attribution, but it is cited here because the identifier mapping
+  is what makes this dataset possible.
+
+## On DrugBank
+
+The `DBxxxxx` identifiers in this dataset come from UniChem's openly published
+cross-reference table, not from DrugBank. No DrugBank data is included,
+redistributed or derived from in this repository, and nothing here is licensed
+from DrugBank or endorsed by them. DrugBank's own data remains subject to their
+terms.
+
+Identifiers are facts about correspondence between databases and are not
+themselves the licensed content of either database.
+
+## No warranty
+
+This dataset is provided as is, without warranty of any kind. It is a
+point-in-time compilation intended for computational screening. **It is not
+suitable for clinical, diagnostic or prescribing use.** Approval status is
+approximated from ChEMBL's `max_phase` field and does not establish regulatory
+status in any jurisdiction. See the limitations section of `README.md`.
